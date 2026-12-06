@@ -33,9 +33,6 @@ Payments infrastructure powering Africa's biggest brands. Autonomous AI agents r
 - 👽 **[reddit](https://github.com/yashiels/reddit-cli)** — Reddit from the terminal — browse, search, vote, reply
 - 🍱 **[hfd](https://github.com/yashiels/home-food-depo-cli)** — order Home Food Deli lunches without opening the browser
 
-#### Web Apps
-- 🎬 **[SkyStream](https://github.com/yashiels/skystream)** — media streaming app ([live](https://skystream-pearl.vercel.app))
-
 #### macOS Apps
 - ☀️ **[KeepAwake](https://github.com/yashiels/keep-awake)** — menu bar app to prevent Jamf-managed screen lock
 
