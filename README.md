@@ -12,7 +12,7 @@ Payments infrastructure powering Africa's biggest brands. Autonomous AI agents r
 
 ### Ventures
 
-<img src="assets/stitch-logo.png" height="20" align="top" /> &nbsp;**[Stitch](https://stitch.money)** — South Africa's leading payments platform. $107M funded. Powers payments for MTN, Vodacom, Takealot, FlySafair, Hollywoodbets. I build across the full stack — online payments, open banking, card-present terminal systems, and merchant infrastructure.
+<img src="assets/stitch-logo.png" height="20" align="top" /> &nbsp;**[Stitch](https://stitch.money)** — South Africa's leading payments platform. $107M funded. Powers payments for MTN, Takealot, FlySafair, Hollywoodbets, Hellopay, Stitch Express. I build across the full stack — online payments, open banking, card-present terminal systems, and merchant infrastructure.
 
 <img src="https://nexiontech.co.za/logo.svg" height="20" align="top" /> &nbsp;**[Nexion Technologies](https://nexiontech.co.za)** — AI agents and autonomous workflows that run businesses and manage lives. Fully on autopilot.
 
